@@ -1,0 +1,342 @@
+[
+  {
+    "id": "chatgpt",
+    "name": "ChatGPT",
+    "category": "General Assistant",
+    "pricing": "freemium",
+    "pricingDetail": "Free / Plus $20/mo / Pro $200/mo",
+    "features": ["text-generation", "code-generation", "image-generation", "web-browsing", "file-analysis", "plugins", "api-access"],
+    "modelInfo": {
+      "provider": "OpenAI",
+      "models": ["GPT-4o", "GPT-4o mini", "o1", "o3"],
+      "contextWindow": "128k tokens",
+      "lastUpdated": "2025-03"
+    },
+    "ratings": { "overall": 4.5, "easeOfUse": 4.7, "outputQuality": 4.4, "speed": 4.2, "valueForMoney": 3.8 },
+    "bestFor": ["General Q&A", "Writing assistance", "Code help", "Research"],
+    "limitations": ["Can hallucinate facts", "Limited real-time data without browsing", "Rate limits on free tier"]
+  },
+  {
+    "id": "claude",
+    "name": "Claude",
+    "category": "General Assistant",
+    "pricing": "freemium",
+    "pricingDetail": "Free / Pro $20/mo / Team $25/mo",
+    "features": ["text-generation", "code-generation", "file-analysis", "web-browsing", "api-access"],
+    "modelInfo": {
+      "provider": "Anthropic",
+      "models": ["Claude 4 Opus", "Claude 4 Sonnet", "Claude 3.5 Haiku"],
+      "contextWindow": "200k tokens",
+      "lastUpdated": "2025-05"
+    },
+    "ratings": { "overall": 4.6, "easeOfUse": 4.6, "outputQuality": 4.7, "speed": 4.3, "valueForMoney": 4.0 },
+    "bestFor": ["Long-form writing", "Code generation", "Analysis", "Creative tasks"],
+    "limitations": ["No native image generation", "Smaller plugin ecosystem", "Limited free tier usage"]
+  },
+  {
+    "id": "gemini",
+    "name": "Gemini",
+    "category": "General Assistant",
+    "pricing": "freemium",
+    "pricingDetail": "Free / Advanced $20/mo",
+    "features": ["text-generation", "code-generation", "image-generation", "web-browsing", "file-analysis", "api-access"],
+    "modelInfo": {
+      "provider": "Google",
+      "models": ["Gemini 2.5 Pro", "Gemini 2.0 Flash", "Gemini 1.5 Pro"],
+      "contextWindow": "1M tokens",
+      "lastUpdated": "2025-04"
+    },
+    "ratings": { "overall": 4.3, "easeOfUse": 4.5, "outputQuality": 4.3, "speed": 4.4, "valueForMoney": 4.2 },
+    "bestFor": ["Multimodal tasks", "Google ecosystem integration", "Research"],
+    "limitations": ["Occasional inconsistency", "Less strong at creative writing", "Privacy concerns with Google data"]
+  },
+  {
+    "id": "perplexity",
+    "name": "Perplexity",
+    "category": "Research",
+    "pricing": "freemium",
+    "pricingDetail": "Free / Pro $20/mo",
+    "features": ["text-generation", "web-browsing", "file-analysis", "api-access"],
+    "modelInfo": {
+      "provider": "Perplexity AI",
+      "models": ["Sonar Large", "Sonar Small"],
+      "contextWindow": "128k tokens",
+      "lastUpdated": "2025-03"
+    },
+    "ratings": { "overall": 4.4, "easeOfUse": 4.8, "outputQuality": 4.3, "speed": 4.5, "valueForMoney": 4.3 },
+    "bestFor": ["Research", "Fact-checking", "Cited answers", "Academic work"],
+    "limitations": ["Less capable at creative tasks", "Limited coding abilities", "Smaller feature set"]
+  },
+  {
+    "id": "copilot",
+    "name": "GitHub Copilot",
+    "category": "Code Assistant",
+    "pricing": "paid",
+    "pricingDetail": "Individual $10/mo / Business $19/mo",
+    "features": ["code-generation", "plugins", "api-access", "collaboration"],
+    "modelInfo": {
+      "provider": "GitHub / OpenAI",
+      "models": ["GPT-4o", "Claude 3.5 Sonnet"],
+      "contextWindow": "64k tokens",
+      "lastUpdated": "2025-02"
+    },
+    "ratings": { "overall": 4.4, "easeOfUse": 4.5, "outputQuality": 4.4, "speed": 4.6, "valueForMoney": 4.0 },
+    "bestFor": ["Code completion", "IDE integration", "Code review", "Documentation"],
+    "limitations": ["Requires IDE setup", "Can suggest incorrect code", "Language-dependent quality"]
+  },
+  {
+    "id": "cursor",
+    "name": "Cursor",
+    "category": "Code Assistant",
+    "pricing": "freemium",
+    "pricingDetail": "Free / Pro $20/mo / Business $40/mo",
+    "features": ["code-generation", "file-analysis", "collaboration"],
+    "modelInfo": {
+      "provider": "Cursor / Multi-model",
+      "models": ["GPT-4o", "Claude 4 Sonnet", "Cursor Small"],
+      "contextWindow": "128k tokens",
+      "lastUpdated": "2025-04"
+    },
+    "ratings": { "overall": 4.5, "easeOfUse": 4.3, "outputQuality": 4.6, "speed": 4.4, "valueForMoney": 4.1 },
+    "bestFor": ["Full-stack development", "Codebase-aware editing", "Refactoring"],
+    "limitations": ["Learning curve for features", "Resource-heavy", "Subscription required for best models"]
+  },
+  {
+    "id": "midjourney",
+    "name": "Midjourney",
+    "category": "Image Generation",
+    "pricing": "paid",
+    "pricingDetail": "Basic $10/mo / Standard $30/mo / Pro $60/mo",
+    "features": ["image-generation"],
+    "modelInfo": {
+      "provider": "Midjourney",
+      "models": ["Midjourney v6.1"],
+      "contextWindow": null,
+      "lastUpdated": "2024-12"
+    },
+    "ratings": { "overall": 4.7, "easeOfUse": 3.8, "outputQuality": 4.9, "speed": 4.0, "valueForMoney": 3.7 },
+    "bestFor": ["Artistic imagery", "Concept art", "Marketing visuals", "Creative exploration"],
+    "limitations": ["Discord-based interface", "No API", "Limited control over details", "No free tier"]
+  },
+  {
+    "id": "dalle3",
+    "name": "DALL-E 3",
+    "category": "Image Generation",
+    "pricing": "freemium",
+    "pricingDetail": "Included with ChatGPT Plus / API usage-based",
+    "features": ["image-generation", "api-access"],
+    "modelInfo": {
+      "provider": "OpenAI",
+      "models": ["DALL-E 3"],
+      "contextWindow": null,
+      "lastUpdated": "2024-10"
+    },
+    "ratings": { "overall": 4.2, "easeOfUse": 4.6, "outputQuality": 4.3, "speed": 4.1, "valueForMoney": 3.9 },
+    "bestFor": ["Text-to-image", "Quick illustrations", "Integrated with ChatGPT"],
+    "limitations": ["Less artistic than Midjourney", "Limited style control", "Content policy restrictions"]
+  },
+  {
+    "id": "stable-diffusion",
+    "name": "Stable Diffusion",
+    "category": "Image Generation",
+    "pricing": "free",
+    "pricingDetail": "Free (open source) / Hosted services vary",
+    "features": ["image-generation", "api-access", "self-hosted"],
+    "modelInfo": {
+      "provider": "Stability AI",
+      "models": ["SDXL", "SD 3.5"],
+      "contextWindow": null,
+      "lastUpdated": "2024-10"
+    },
+    "ratings": { "overall": 4.1, "easeOfUse": 3.2, "outputQuality": 4.2, "speed": 4.3, "valueForMoney": 4.8 },
+    "bestFor": ["Custom model training", "Open-source workflows", "Batch generation", "Privacy"],
+    "limitations": ["Requires technical setup", "Hardware-intensive", "Inconsistent quality without tuning"]
+  },
+  {
+    "id": "jasper",
+    "name": "Jasper",
+    "category": "Writing",
+    "pricing": "paid",
+    "pricingDetail": "Creator $49/mo / Pro $69/mo / Business custom",
+    "features": ["text-generation", "collaboration", "plugins"],
+    "modelInfo": {
+      "provider": "Jasper AI",
+      "models": ["Multi-model (GPT-4, Claude)"],
+      "contextWindow": "32k tokens",
+      "lastUpdated": "2025-01"
+    },
+    "ratings": { "overall": 3.9, "easeOfUse": 4.4, "outputQuality": 3.9, "speed": 4.2, "valueForMoney": 3.2 },
+    "bestFor": ["Marketing copy", "Blog posts", "Brand voice", "Team collaboration"],
+    "limitations": ["Expensive for individuals", "Output can feel generic", "Limited technical writing"]
+  },
+  {
+    "id": "copyai",
+    "name": "Copy.ai",
+    "category": "Writing",
+    "pricing": "freemium",
+    "pricingDetail": "Free / Pro $49/mo / Enterprise custom",
+    "features": ["text-generation", "collaboration", "plugins"],
+    "modelInfo": {
+      "provider": "Copy.ai",
+      "models": ["Multi-model"],
+      "contextWindow": "16k tokens",
+      "lastUpdated": "2025-02"
+    },
+    "ratings": { "overall": 3.7, "easeOfUse": 4.5, "outputQuality": 3.6, "speed": 4.3, "valueForMoney": 3.5 },
+    "bestFor": ["Sales copy", "Email sequences", "Social media", "Ad copy"],
+    "limitations": ["Quality varies by template", "Limited long-form writing", "Smaller context window"]
+  },
+  {
+    "id": "notion-ai",
+    "name": "Notion AI",
+    "category": "Writing",
+    "pricing": "paid",
+    "pricingDetail": "Add-on $10/mo per member",
+    "features": ["text-generation", "file-analysis", "collaboration"],
+    "modelInfo": {
+      "provider": "Notion / Multi-model",
+      "models": ["GPT-4o", "Claude"],
+      "contextWindow": "32k tokens",
+      "lastUpdated": "2025-03"
+    },
+    "ratings": { "overall": 4.0, "easeOfUse": 4.7, "outputQuality": 3.8, "speed": 4.4, "valueForMoney": 3.6 },
+    "bestFor": ["Note-taking", "Knowledge management", "Document editing", "Team wikis"],
+    "limitations": ["Requires Notion subscription", "Limited outside Notion ecosystem", "Basic AI capabilities"]
+  },
+  {
+    "id": "runway",
+    "name": "Runway",
+    "category": "Audio/Video",
+    "pricing": "freemium",
+    "pricingDetail": "Free / Standard $12/mo / Pro $28/mo",
+    "features": ["video", "image-generation"],
+    "modelInfo": {
+      "provider": "Runway",
+      "models": ["Gen-3 Alpha"],
+      "contextWindow": null,
+      "lastUpdated": "2025-01"
+    },
+    "ratings": { "overall": 4.3, "easeOfUse": 4.2, "outputQuality": 4.4, "speed": 3.5, "valueForMoney": 3.4 },
+    "bestFor": ["Video generation", "Motion design", "Visual effects", "Creative production"],
+    "limitations": ["Short clip duration", "Expensive credits", "Slow generation times"]
+  },
+  {
+    "id": "elevenlabs",
+    "name": "ElevenLabs",
+    "category": "Audio/Video",
+    "pricing": "freemium",
+    "pricingDetail": "Free / Starter $5/mo / Creator $22/mo / Pro $99/mo",
+    "features": ["audio", "api-access"],
+    "modelInfo": {
+      "provider": "ElevenLabs",
+      "models": ["Multilingual v2", "Turbo v2.5"],
+      "contextWindow": null,
+      "lastUpdated": "2025-02"
+    },
+    "ratings": { "overall": 4.5, "easeOfUse": 4.6, "outputQuality": 4.8, "speed": 4.5, "valueForMoney": 4.0 },
+    "bestFor": ["Voice cloning", "Text-to-speech", "Audiobooks", "Dubbing"],
+    "limitations": ["Character limits on free tier", "Voice cloning ethics", "Limited music generation"]
+  },
+  {
+    "id": "suno",
+    "name": "Suno",
+    "category": "Audio/Video",
+    "pricing": "freemium",
+    "pricingDetail": "Free / Pro $10/mo / Premier $30/mo",
+    "features": ["audio"],
+    "modelInfo": {
+      "provider": "Suno AI",
+      "models": ["Suno v4"],
+      "contextWindow": null,
+      "lastUpdated": "2025-01"
+    },
+    "ratings": { "overall": 4.1, "easeOfUse": 4.7, "outputQuality": 4.0, "speed": 4.3, "valueForMoney": 4.2 },
+    "bestFor": ["Music generation", "Song creation", "Jingles", "Creative audio"],
+    "limitations": ["Limited genre control", "Inconsistent quality", "Copyright concerns"]
+  },
+  {
+    "id": "huggingchat",
+    "name": "HuggingChat",
+    "category": "General Assistant",
+    "pricing": "free",
+    "pricingDetail": "Free (open source)",
+    "features": ["text-generation", "code-generation", "web-browsing", "self-hosted"],
+    "modelInfo": {
+      "provider": "Hugging Face",
+      "models": ["Llama 3.1", "Mixtral", "Command R+"],
+      "contextWindow": "32k tokens",
+      "lastUpdated": "2025-03"
+    },
+    "ratings": { "overall": 3.8, "easeOfUse": 4.3, "outputQuality": 3.6, "speed": 4.0, "valueForMoney": 4.9 },
+    "bestFor": ["Open-source AI access", "Model comparison", "Privacy-focused use", "Learning"],
+    "limitations": ["Lower quality than proprietary models", "Limited features", "Occasional downtime"]
+  },
+  {
+    "id": "v0",
+    "name": "v0",
+    "category": "Code Assistant",
+    "pricing": "freemium",
+    "pricingDetail": "Free / Premium $20/mo",
+    "features": ["code-generation", "image-generation"],
+    "modelInfo": {
+      "provider": "Vercel",
+      "models": ["Multi-model"],
+      "contextWindow": "128k tokens",
+      "lastUpdated": "2025-04"
+    },
+    "ratings": { "overall": 4.2, "easeOfUse": 4.8, "outputQuality": 4.3, "speed": 4.5, "valueForMoney": 4.1 },
+    "bestFor": ["UI component generation", "React/Next.js development", "Prototyping", "Design-to-code"],
+    "limitations": ["Limited to frontend/UI", "Next.js focused", "Limited customization"]
+  },
+  {
+    "id": "bolt",
+    "name": "Bolt",
+    "category": "Code Assistant",
+    "pricing": "freemium",
+    "pricingDetail": "Free / Pro $20/mo / Team $40/mo",
+    "features": ["code-generation", "collaboration"],
+    "modelInfo": {
+      "provider": "StackBlitz",
+      "models": ["Multi-model"],
+      "contextWindow": "128k tokens",
+      "lastUpdated": "2025-03"
+    },
+    "ratings": { "overall": 4.1, "easeOfUse": 4.6, "outputQuality": 4.1, "speed": 4.4, "valueForMoney": 4.0 },
+    "bestFor": ["Full-stack app generation", "Rapid prototyping", "Web development"],
+    "limitations": ["Limited language support", "Quality varies with complexity", "Browser-based only"]
+  },
+  {
+    "id": "lovable",
+    "name": "Lovable",
+    "category": "Code Assistant",
+    "pricing": "freemium",
+    "pricingDetail": "Free / Starter $20/mo / Pro $50/mo",
+    "features": ["code-generation", "collaboration"],
+    "modelInfo": {
+      "provider": "Lovable",
+      "models": ["Multi-model"],
+      "contextWindow": "100k tokens",
+      "lastUpdated": "2025-03"
+    },
+    "ratings": { "overall": 4.0, "easeOfUse": 4.7, "outputQuality": 4.0, "speed": 4.3, "valueForMoney": 3.8 },
+    "bestFor": ["Full-stack app creation", "Non-developer friendly", "Rapid MVP building"],
+    "limitations": ["Limited backend complexity", "Opinionated stack choices", "Debugging can be difficult"]
+  },
+  {
+    "id": "mistral-le-chat",
+    "name": "Mistral Le Chat",
+    "category": "General Assistant",
+    "pricing": "freemium",
+    "pricingDetail": "Free / Pro $14/mo",
+    "features": ["text-generation", "code-generation", "web-browsing", "api-access", "self-hosted"],
+    "modelInfo": {
+      "provider": "Mistral AI",
+      "models": ["Mistral Large", "Mistral Medium", "Mistral Small"],
+      "contextWindow": "128k tokens",
+      "lastUpdated": "2025-04"
+    },
+    "ratings": { "overall": 4.1, "easeOfUse": 4.4, "outputQuality": 4.1, "speed": 4.5, "valueForMoney": 4.4 },
+    "bestFor": ["European data compliance", "Multilingual tasks", "Open-weight models", "Cost-effective API"],
+    "limitations": ["Smaller ecosystem", "Less brand recognition", "Fewer integrations"]
+  }
+]
